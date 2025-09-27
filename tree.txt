@@ -1,0 +1,135 @@
+.
+├── backend
+│   ├── docker-compose.yaml
+│   ├── Dockerfile
+│   ├── requirements.txt
+│   └── website
+│       ├── app
+│       │   ├── admin.py
+│       │   ├── apps.py
+│       │   ├── __init__.py
+│       │   ├── migrations
+│       │   │   ├── 0001_initial.py
+│       │   │   ├── 0002_rename_user_task_owned_id.py
+│       │   │   ├── 0003_rename_owned_id_task_owner_id.py
+│       │   │   ├── 0004_contact.py
+│       │   │   └── __init__.py
+│       │   ├── models.py
+│       │   ├── permissions.py
+│       │   ├── serializers.py
+│       │   ├── tests.py
+│       │   ├── urls.py
+│       │   └── views.py
+│       ├── manage.py
+│       └── website
+│           ├── asgi.py
+│           ├── config.py
+│           ├── __init__.py
+│           ├── settings.py
+│           ├── urls.py
+│           └── wsgi.py
+├── docker-compose-prod.yaml
+├── docker-compose.yaml
+├── frontend
+│   ├── dist-server
+│   │   ├── server
+│   │   │   ├── logger.js
+│   │   │   └── server.js
+│   │   └── src
+│   │       └── utils_other
+│   │           └── types.js
+│   ├── docker-compose.yaml
+│   ├── Dockerfile
+│   ├── Dockerfile.prod
+│   ├── eslint.config.js
+│   ├── index.html
+│   ├── logs
+│   │   ├── Critical-2025-09-27.log
+│   │   ├── Errors-2025-09-27.log
+│   │   └── InterErrors-2025-09-27.log
+│   ├── node_modules
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── postcss.config.js
+│   ├── public
+│   │   ├── logo.svg
+│   │   └── robots.txt
+│   ├── README.md
+│   ├── server
+│   │   ├── logger.ts
+│   │   ├── nodemon.json
+│   │   └── server.ts
+│   ├── src
+│   │   ├── assets
+│   │   │   └── react.svg
+│   │   ├── components
+│   │   │   ├── app
+│   │   │   │   ├── AppNavbar.tsx
+│   │   │   │   ├── BubblesBg.tsx
+│   │   │   │   ├── Cookies.tsx
+│   │   │   │   ├── Error.tsx
+│   │   │   │   ├── NotFound.tsx
+│   │   │   │   └── TopNavbar.tsx
+│   │   │   └── svgs
+│   │   │       ├── checkBox.tsx
+│   │   │       ├── email.tsx
+│   │   │       ├── info.tsx
+│   │   │       ├── navbar
+│   │   │       │   ├── dashboard.tsx
+│   │   │       │   ├── leftArrow.tsx
+│   │   │       │   ├── logo.tsx
+│   │   │       │   ├── logout.tsx
+│   │   │       │   ├── sandwich.tsx
+│   │   │       │   ├── settings.tsx
+│   │   │       │   ├── tasks.tsx
+│   │   │       │   └── user.tsx
+│   │   │       ├── password.tsx
+│   │   │       ├── themeToggleDark.tsx
+│   │   │       ├── themeToggleLight.tsx
+│   │   │       └── userNotOutlined.tsx
+│   │   ├── css
+│   │   │   ├── app.css
+│   │   │   └── index.css
+│   │   ├── hooks
+│   │   │   ├── useInteractiveBubble.tsx
+│   │   │   ├── useMediaQueries.tsx
+│   │   │   └── useTheme.tsx
+│   │   ├── main.css
+│   │   ├── main.tsx
+│   │   ├── routes
+│   │   │   ├── app
+│   │   │   │   ├── dashboard
+│   │   │   │   │   └── index.lazy.tsx
+│   │   │   │   ├── index.lazy.tsx
+│   │   │   │   ├── route.tsx
+│   │   │   │   ├── tasks
+│   │   │   │   │   ├── $taskid.lazy.tsx
+│   │   │   │   │   └── index.lazy.tsx
+│   │   │   │   └── user
+│   │   │   │       └── index.lazy.tsx
+│   │   │   ├── contact.lazy.tsx
+│   │   │   ├── index.lazy.tsx
+│   │   │   ├── login.lazy.tsx
+│   │   │   ├── privacy.lazy.tsx
+│   │   │   ├── register.lazy.tsx
+│   │   │   ├── __root.tsx
+│   │   │   └── tos.lazy.tsx
+│   │   ├── routeTree.gen.ts
+│   │   ├── utils_fetch
+│   │   │   ├── auth.tsx
+│   │   │   └── fetch.tsx
+│   │   ├── utils_other
+│   │   │   ├── context.tsx
+│   │   │   ├── defaults.tsx
+│   │   │   ├── helperFunctions.tsx
+│   │   │   └── types.tsx
+│   │   └── vite-env.d.ts
+│   ├── tailwind.config.js
+│   ├── tsconfig.json
+│   ├── tsconfig.node.json
+│   ├── tsconfig.server.json
+│   └── vite.config.ts
+├── README.md
+└── tree.txt
+
+30 directories, 103 files

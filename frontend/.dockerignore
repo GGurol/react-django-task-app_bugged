@@ -1,0 +1,17 @@
+
+
+# Ignore installed packages
+node_modules 
+
+# Ignore log files and temporary files
+logs 
+*.log
+
+# Ignore builds
+dist
+dist-server
+
+# Ignore IDE and editor files 
+.vscode 
+
+   

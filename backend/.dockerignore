@@ -1,0 +1,20 @@
+# Ignore environment files
+
+# Ignore installed packages
+venv
+
+# Ignore log files and temporary files
+logs 
+*.log
+
+# Ignore cache
+__pycache__
+
+# Ignore builds
+dist
+dist-server
+
+# Ignore IDE and editor files 
+.vscode 
+
+   
